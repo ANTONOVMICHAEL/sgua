@@ -1,0 +1,97 @@
+.uf-explorer {
+  --ex-ink:#191932;--ex-muted:#5b5c72;--ex-rule:#d7d6e2;--ex-violet:#4436bc;
+  background:#f6f5fb;color:var(--ex-ink);color-scheme:light;
+  padding:clamp(20px,3vw,42px);font:400 1rem/1.48 system-ui,-apple-system,"Segoe UI",sans-serif;
+  border-radius:14px;min-width:0;box-sizing:border-box;font-variant-numeric:tabular-nums;
+}
+.uf-explorer *, .uf-explorer *::before,.uf-explorer *::after{box-sizing:border-box}
+.uf-explorer h3,.uf-explorer p,.uf-explorer dl{margin:0}
+.uf-explorer h3{font-weight:620;font-size:1.24rem;line-height:1.22;letter-spacing:-.03em;color:var(--ex-ink)}
+.uf-explorer a{color:var(--ex-violet);text-decoration:underline;text-underline-offset:.19em;text-decoration-color:#ada4da}
+.uf-explorer a:hover{text-decoration-color:currentColor}
+.uf-explorer button,.uf-explorer input,.uf-explorer select{font:inherit;letter-spacing:normal}
+.uf-explorer :is(button,input,select,summary,a,canvas):focus-visible{outline:2px solid #4944d8;outline-offset:3px}
+.uf-explorer .ex-row,.uf-explorer .ex-controls {display:flex;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:24px}
+.uf-explorer .ex-row{justify-content:space-between;align-items:center}
+.uf-explorer .ex-controls>.ex-button{margin-inline-start:auto}
+.uf-explorer .ex-field{display:flex;flex-direction:column;gap:6px;min-width:0;max-width:100%;margin:0;color:var(--ex-ink);text-transform:none;letter-spacing:normal}
+.uf-explorer .ex-field span,.uf-explorer .ex-kicker,.uf-explorer .ex-small,.uf-explorer .ex-foot {color:var(--ex-muted);font:450 .875rem/1.45 system-ui,sans-serif}
+.uf-explorer .ex-field select,.uf-explorer input {color:var(--ex-ink);background-color:#fcfbff;border:1px solid #bcbccf;border-radius:6px;min-height:42px;padding:8px 12px;line-height:1.25;font-size:.95rem;max-width:100%}
+.uf-explorer .ex-field select{appearance:none;cursor:pointer;padding-right:2.5rem;background-image:linear-gradient(45deg,transparent 50%,#575174 50%),linear-gradient(135deg,#575174 50%,transparent 50%);background-position:calc(100% - 17px) 51%,calc(100% - 12px) 51%;background-size:5px 5px;background-repeat:no-repeat;text-overflow:ellipsis}
+.uf-explorer .ex-controls .ex-field:first-child{width:min(28rem,100%)}
+.uf-explorer .ex-controls .ex-field:nth-child(2){width:min(22rem,100%)}
+.uf-explorer .ex-button{min-height:42px;background:#eeedf6;color:#312e55;border:1px solid #c5c3d6;border-radius:6px;padding:8px 16px;font-weight:550;font-size:.875rem;cursor:pointer;white-space:nowrap;box-shadow:none}
+.uf-explorer .ex-button:hover{border-color:#9692ba;background:#e6e3f6}
+.uf-explorer .ex-button.solid{background:#302956;color:white;border-color:#302956}
+.uf-explorer .ex-button.solid:hover{background:#463c76}
+.uf-explorer .ex-split{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(205px,.8fr);border-block:1px solid var(--ex-rule)}
+.uf-explorer .ex-plot{padding:24px 24px 16px 0;min-width:0}
+.uf-explorer .ex-plot-top,.uf-explorer .ex-comp-head{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.uf-explorer .ex-readout{font-size:clamp(2rem,4vw,3.8rem);line-height:1.12;font-weight:550;letter-spacing:-.065em;margin-top:3px}
+.uf-explorer .ex-readout small,.uf-explorer .ex-values small{display:inline-block;font-size:.94rem;color:var(--ex-muted);font-weight:480;letter-spacing:normal;white-space:normal}
+.uf-explorer .ex-delta{font:550 .82rem/1.35 system-ui,sans-serif;color:#41416a;border-radius:4px;padding:5px 9px;background:#e8e6f4;white-space:nowrap}
+.uf-explorer .ex-chart{position:relative;margin-top:12px}
+.uf-explorer .ex-chart canvas{display:block;width:100%;height:clamp(170px,20vw,238px);touch-action:pan-y;cursor:crosshair}
+.uf-explorer .ex-cursor{width:12px;height:12px;position:absolute;pointer-events:none;border:2px solid #fff;background:#4b41da;box-shadow:0 0 0 3px #5757dc38;border-radius:50%;transform:translate(-50%,-50%)}
+.uf-explorer .ex-chart output{display:block;width:fit-content;color:#44415c;font:550 .81rem/1.4 system-ui,sans-serif;padding:3px 8px;background:#e9e7f2;border-radius:3px;margin:2px 0 0 auto}
+.uf-explorer .ex-notes{padding:26px 0 20px 25px;border-inline-start:1px solid var(--ex-rule);min-width:0;overflow-wrap:anywhere}
+.uf-explorer .ex-notes>p{margin-top:10px;font-size:.96rem;color:#48485f}
+.uf-explorer .ex-notes dl{margin-top:20px}
+.uf-explorer .ex-notes dt,.uf-explorer .ex-label{font-size:.82rem;font-weight:550;color:var(--ex-muted)}
+.uf-explorer .ex-notes dd{margin:2px 0 11px;font-size:.9rem;line-height:1.4}
+.uf-explorer .ex-detail{padding-top:10px}
+.uf-explorer summary{cursor:pointer;line-height:1.45;list-style-position:inside;padding:12px 0;color:#363452;font-weight:550}
+.uf-explorer .ex-detail summary span{color:var(--ex-muted);font-size:.85rem;margin-left:.4rem;font-weight:400}
+.uf-explorer .ex-scroll{overflow-x:auto;max-height:22rem}
+.uf-explorer table{border-collapse:collapse;width:100%;font-size:.88rem;text-align:left;background:transparent;color:var(--ex-ink)}
+.uf-explorer th,.uf-explorer td{padding:9px 10px 9px 0;border-bottom:1px solid var(--ex-rule)}
+.uf-explorer th{font-weight:560;color:var(--ex-muted)}
+.uf-explorer td:nth-child(2){font-variant-numeric:tabular-nums;white-space:nowrap}
+.uf-explorer .ex-comp{border-block:1px solid var(--ex-rule);padding:25px 0 22px}
+.uf-explorer .ex-comp-head>span,.uf-explorer .ex-source-list small{font-size:.87rem;font-weight:500;color:var(--ex-muted)}
+.uf-explorer .ex-values{display:flex;align-items:start;gap:clamp(25px,6vw,80px);margin:24px 0}
+.uf-explorer .ex-values strong{display:block;line-height:1.2;font-size:clamp(1.65rem,3.1vw,3rem);font-weight:580;letter-spacing:-.055em}
+.uf-explorer .ex-label{display:inline-flex;align-items:center;gap:7px}
+.uf-explorer .ex-label:before{content:"";width:9px;height:9px;display:inline-block;background:var(--tone);border-radius:50%}
+.uf-explorer .academy{--tone:#5244e1}
+.uf-explorer .peers{--tone:#a44920}
+.uf-explorer .ex-range{position:relative;height:3px;background:#c9c8d6;margin:27px 7px 19px}
+.uf-explorer .ex-interval{position:absolute;height:8px;background:#a6a4c0;top:-2px}
+.uf-explorer .ex-pin{position:absolute;width:14px;height:14px;border:2px solid #f6f5fb;background:var(--tone);border-radius:50%;transform:translateX(-50%);bottom:1px}
+.uf-explorer .ex-pin.peers{top:1px;bottom:auto}
+.uf-explorer .ex-foot{padding-top:14px}
+.uf-explorer .ex-source-list details{border-top:1px solid var(--ex-rule);padding-inline:3px}
+.uf-explorer .ex-source-list summary{display:flex;gap:12px;align-items:baseline;justify-content:space-between}
+.uf-explorer .ex-source-list details summary:before{content:"+";font:500 1.15rem/1 monospace;color:#605c88}
+.uf-explorer .ex-source-list details[open] summary:before{content:"−"}
+.uf-explorer .ex-source-list summary>span{flex:1}
+.uf-explorer .ex-source-list details p{margin:4px 0 12px 24px;font-size:.9rem;color:var(--ex-muted)}
+.uf-explorer .ex-goal{display:grid;grid-template-columns:minmax(200px,.8fr) minmax(0,1.3fr);border-top:1px solid var(--ex-rule);padding-top:24px;gap:30px}
+.uf-explorer .ex-goal p{margin:7px 0}
+.uf-explorer .ex-goal .ex-goal-status{color:#49415f;font-weight:550}
+.uf-explorer .ex-form-fields{display:grid;grid-template-columns:minmax(100px,.9fr) minmax(110px,1fr) minmax(90px,.8fr);gap:10px}
+.uf-explorer .ex-goal-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}
+.uf-explorer .ex-feedback{color:#3f3675;font-size:.9rem;font-weight:560;min-height:1.3em}
+.uf-explorer .ex-empty{color:var(--ex-muted);border-top:1px solid var(--ex-rule);padding:24px 0}
+@media(max-width:850px){
+  .uf-explorer .ex-split{grid-template-columns:minmax(0,1.4fr) minmax(190px,.8fr)}
+  .uf-explorer .ex-goal{grid-template-columns:1fr}
+  .uf-explorer .ex-controls .ex-field{flex:1 1 190px}
+}
+@media(max-width:620px){
+  .uf-explorer{padding:16px;border-radius:8px}
+  .uf-explorer .ex-controls{gap:10px}
+  .uf-explorer .ex-split{display:block}
+  .uf-explorer .ex-plot{padding:18px 0 12px}
+  .uf-explorer .ex-notes{padding:16px 0 3px;border-inline:0;border-top:1px solid var(--ex-rule)}
+  .uf-explorer .ex-field{width:100%}
+  .uf-explorer .ex-controls>.ex-button{margin-left:0}
+  .uf-explorer .ex-goal{gap:15px}
+  .uf-explorer .ex-form-fields{grid-template-columns:1fr 1fr}
+  .uf-explorer .ex-form-fields .ex-field:first-child{grid-column:span 2}
+  .uf-explorer .ex-source-list summary{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:no-preference){
+ .uf-explorer .ex-button,.uf-explorer a,.uf-explorer .ex-field select{transition:background .16s ease,color .16s ease,border-color .16s ease}
+ .uf-explorer .ex-cursor{transition:left .08s ease,top .08s ease}
+}
