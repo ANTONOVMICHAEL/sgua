@@ -1,37 +1,25 @@
 <!doctype html>
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#090c1a"><meta name="description" content="Исследуй открытые показатели Саратовской государственной юридической академии, их динамику и сравнения с профильными вузами.">
-<title>UniFuture — Атлас академии</title>
-<link rel="icon" href="./mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./base.css"><link rel="stylesheet" href="./orbit.css"><link rel="stylesheet" href="./explorer.css">
-<script defer src="./data.js"></script><script defer src="./orbit.js"></script><script defer src="./explorer.js"></script><script defer src="./app.js"></script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'"><meta name="theme-color" content="#111c30"><meta name="description" content="Рабочее пространство стратегического развития Саратовской государственной юридической академии.">
+<title>UniFuture OS · Пульт ректора СГЮА</title>
+<link rel="icon" href="./mark.svg" type="image/svg+xml"><link rel="manifest" href="./app.webmanifest">
+<link rel="stylesheet" href="./os.css">
+<script defer src="./factors.js"></script>
+<script defer src="./data.js"></script><script defer src="./sector-series.js"></script><script defer src="./os-core.js"></script>
+<script defer src="./os-planning.js"></script><script defer src="./os-finance.js"></script><script defer src="./os-forecast.js"></script>
+<script defer src="./os-calls.js"></script><script defer src="./os-diagnosis.js"></script><script defer src="./os-data.js"></script><script defer src="./os-sectors.js"></script><script defer src="./os-report.js"></script><script defer src="./os-app.js"></script>
 </head><body>
-<a class="skip" href="#workspace">К показателям</a>
-<div class="night" id="atlas">
-<header class="wrap top">
-<a class="brand" href="#atlas" aria-label="UniFuture, главная"><img src="./mark.svg" alt="" width="34" height="34"><span>Uni<span>Future</span></span></a>
-<nav class="global" aria-label="Основное меню"><a href="#atlas" aria-current="page">Обзор</a><a href="#metrics">Показатели</a><a href="#compare">Сравнение</a><a href="#goals">Цели</a><a href="#sources">Источники</a></nav>
-<div class="tools"><button id="motion" class="motion" aria-label="Остановить движение" aria-pressed="false" title="Остановить движение"></button><label class="period"><span>Отчетный год</span><select id="year" aria-label="Отчетный год"></select></label></div>
-</header>
-<main id="main">
-<div class="wrap stage">
-<div class="intro">
-<p class="identity"><span class="slash"></span>СГЮА <i></i> Стратегическое развитие</p>
-<h1>Атлас<br><em>академии</em></h1>
-<p class="lede">Саратовская государственная юридическая академия. Образование, финансы, кадры и наука в динамике.</p>
-<div class="intro-actions"><a class="primary" href="#metrics">Исследовать показатели</a><a class="secondary" href="#compare">Сравнить вузы</a></div>
-</div>
-<div class="instrument"><div id="orb" aria-label="Карта направлений"></div><div class="scene-foot"><span class="cross" aria-hidden="true">+</span><span id="orbit-state">Карта направлений</span><span class="calibration" aria-hidden="true"></span></div></div>
-</div>
-<div class="wrap summary"><div class="summary-label"><span>Академия в цифрах</span><span id="summary-period"></span></div><div class="figures" id="figures"></div></div>
-</main></div>
-<section class="paper" id="workspace" aria-labelledby="work-title" tabindex="-1">
-<div class="wrap">
-<div class="report-head"><div class="report-id"><b aria-hidden="true"></b> Аналитика СГЮА</div><div class="scope"><span class="period-note" id="work-period"></span><select id="work-domain" aria-label="Направление аналитики"></select></div></div>
-<div class="section-row"><h2 id="work-title">Показатели</h2><nav class="tabs" aria-label="Разделы аналитики"><a href="#metrics">Динамика</a><a href="#compare">Аналоги</a><a href="#goals">Цели</a><a href="#sources">Источники</a></nav></div>
-<div id="explorer"></div>
-</div></section>
-<footer><div class="wrap foot"><span class="foot-brand">UniFuture</span><span>СГЮА · Открытая аналитика</span><a href="#atlas">К началу</a></div></footer>
-<noscript>Для работы интерактивной карты и графиков включи JavaScript.</noscript>
+<a class="skip" href="#surface">Перейти к расчетам</a>
+<div id="layout"><aside class="rail" id="rail"><a class="wordmark" href="#home"><img src="./mark.svg" alt=""><b>UniFuture</b><small>OS</small></a>
+<div class="academy"><span class="academyline"></span><b>СГЮА</b><span>Саратовская государственная<br>юридическая академия</span></div>
+<nav id="menu" aria-label="Рабочие разделы"></nav>
+<div class="rail-end"><a href="./guide/index.html" id="guide-link">Руководство</a><a href="./atlas.html">Атлас 0.5 ↗</a></div></aside>
+<div class="desk"><header class="topbar"><button id="menutoggle" type="button" aria-controls="rail" aria-expanded="false">Разделы</button><span class="crumb"><i></i> Стратегическое развитие <b>/</b> <span id="breadcrumb">Сводка</span></span>
+<div class="toptools"><button id="searchtoggle" class="find" aria-label="Найти раздел"><span aria-hidden="true">⌕</span> <span>Поиск</span> <kbd>Ctrl K</kbd></button>
+<label class="yearpick"><span>Срез</span><select id="year" aria-label="Отчетный год"></select></label></div></header>
+<main id="surface" tabindex="-1"><h1>Пульт ректора</h1><p role="status">Загружаются показатели Академии…</p></main>
+<footer><span>UniFuture OS · СГЮА</span><span id="storage-status">Локальная рабочая область</span></footer></div></div>
+<dialog id="searchdialog"><form method="dialog" class="searchhead"><label for="command">Быстрый переход</label><button aria-label="Закрыть">×</button></form><input id="command" type="search" placeholder="Например, риски или стоимость обучения"><div id="matches"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div><noscript>Для выполнения расчетов включи JavaScript в браузере.</noscript>
 </body></html>

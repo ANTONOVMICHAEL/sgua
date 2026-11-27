@@ -252,7 +252,7 @@
           select('parentId','В составе проекта',[['','Самостоятельная запись'],...available.map(o=>[o.id,o.name])],p?.parentId||''),
           input('owner','Ответственный',p?.owner||'','required maxlength="240"'),
           input('start','Начало',p?.start||date(),'required type="date"'),
-          input('due','Срок завершения',p?.due||'','required type="date"'),
+          input('due','Срок завершения',p?.due||params.due||'','required type="date"'),
           input('nextCheck','Следующая контрольная дата',p?.nextCheck||'','type="date"'),
           input('budget','План расходов, руб.',p?.budget??params.budget??'','type="number" min="0" step="any"'),
           input('spent','Факт расходов, руб.',p?.spent??'','type="number" min="0" step="any"'),
@@ -310,7 +310,7 @@
       if(!action) return;
       if(action==='new'){mode='new';oldGoal=null;binding='';notice='';repaint();}
       if(action==='detail'||action==='edit'){oldGoal=null;mode=action;notice='';repaint();}
-      if(action==='firstkpi')ctx.go('kpis',{afterProject:{name:params.name,source:preSource,budget:params.budget,hours:params.hours,effect:params.effect}});
+      if(action==='firstkpi')ctx.go('kpis',{afterProject:{name:params.name,source:preSource,budget:params.budget,hours:params.hours,effect:params.effect,due:params.due}});
       if(action==='viewkpi')ctx.go('kpis',{kpiId:activeP().kpiId});
       if(action==='addproject')ctx.go('projects',{kpiId:selectedK});
       if(action==='roadmap')download('UniFuture-roadmap.csv',roadmap(state.kpis,state.projects),'text/csv;charset=utf-8');
